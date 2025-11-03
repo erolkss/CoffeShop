@@ -96,12 +96,14 @@
                     android:layout_width="0dp"
                     android:layout_height="170dp"
                     android:layout_marginHorizontal="16dp"
-                    android:scaleType="fitXY"
+                    android:scaleType="centerCrop"
                     app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
                     app:shapeAppearanceOverlay="@style/CircleCornerImageView"
                     tools:srcCompat="@tools:sample/backgrounds/scenic" />
+
 
                 <ProgressBar
                     android:id="@+id/progressBarBanner"
