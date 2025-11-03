@@ -1,4 +1,4 @@
-package br.com.erolkss.coffeeshop
+package br.com.erolkss.coffeeshop.Activity
 
 import android.content.Intent
 import android.os.Bundle
