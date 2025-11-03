@@ -1,0 +1,14 @@
+package br.com.erolkss.coffeeshop.viewModel
+
+import androidx.lifecycle.LiveData
+import androidx.lifecycle.ViewModel
+import br.com.erolkss.coffeeshop.Domain.BannerModel
+import br.com.erolkss.coffeeshop.repository.MainRepository
+
+class MainViewModel : ViewModel() {
+    private val repository = MainRepository()
+
+    fun loadBanner(): LiveData<MutableList<BannerModel>> {
+        return repository.loadBanner()
+    }
+}
