@@ -3,6 +3,7 @@ package br.com.erolkss.coffeeshop.viewModel
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.ViewModel
 import br.com.erolkss.coffeeshop.Domain.BannerModel
+import br.com.erolkss.coffeeshop.Domain.CategoryModel
 import br.com.erolkss.coffeeshop.repository.MainRepository
 
 class MainViewModel : ViewModel() {
@@ -10,5 +11,9 @@ class MainViewModel : ViewModel() {
 
     fun loadBanner(): LiveData<MutableList<BannerModel>> {
         return repository.loadBanner()
+    }
+
+    fun loadCategory(): LiveData<MutableList<CategoryModel>> {
+        return repository.loadCategory()
     }
 }
