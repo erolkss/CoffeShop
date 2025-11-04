@@ -1,9 +1,11 @@
 package br.com.erolkss.coffeeshop.adapter
 
 import android.content.Context
+import android.content.Intent
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
+import br.com.erolkss.coffeeshop.Activity.DetailActivity
 import br.com.erolkss.coffeeshop.Domain.ItemsModel
 import br.com.erolkss.coffeeshop.databinding.ViewholderItemListBinding
 import com.bumptech.glide.Glide
@@ -34,6 +36,9 @@ class ItemListCategoryAdapter(val items: MutableList<ItemsModel>) :
             .into(holder.binding.pic)
 
         holder.itemView.setOnClickListener {
+            val intent = Intent(context, DetailActivity::class.java)
+            intent.putExtra("object", items[position])
+            context.startActivity(intent)
         }
     }
 
