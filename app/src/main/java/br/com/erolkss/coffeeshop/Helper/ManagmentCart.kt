@@ -41,7 +41,7 @@ class ManagmentCart(val context: Context) {
         listener.onChanged()
     }
 
-    fun romveItem(
+    fun removeItem(
         listItems: ArrayList<ItemsModel>,
         position: Int,
         listener: ChangeNumberItemsListener
